@@ -1,0 +1,21 @@
+T7MP-MOD 0.7.1 - fast raw Lua capture
+
+Close the game and copy d3d11.dll into the game folder, replacing it.
+Keep existing .t7mp-mod files and tools. This patch retains 0.7 features;
+it does not yet add native progression popups or weapon leveling.
+
+Enter a multiplayer match, then run:
+luadump raw
+
+Wait for:
+[LUA] Raw Lua export complete: N files. You can ZIP lua-dump now.
+
+lua_status reports pending/running or idle and the last completed count.
+ZIP .t7mp-mod/lua-dump and send it back. Include raw-export-manifest.txt.
+No decompilation wait is needed: raw .luac files are sufficient.
+The exporter writes a snapshot of loaded/cached Lua assets. If a HUD asset
+isn't loaded in the current map, this command cannot invent or recover it.
+
+Validation: raw byte equality, export manifest, pending/completion state,
+duplicate request handling, native Lua roundtrip tests, bot/hook regressions,
+and D3D11 device/present/resize smoke test passed.

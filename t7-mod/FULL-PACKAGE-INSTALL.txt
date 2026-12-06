@@ -1,0 +1,15 @@
+T7MP-MOD 0.8 - FULL PACKAGE
+
+Close the game. Extract BOTH d3d11.dll and the .t7mp-mod folder into the
+folder containing the game executable. Merge folders and replace supplied
+files. Do not delete your existing .t7mp-mod folder or saved progression.
+
+Includes the beta-compatible hksc.exe, Lua decompiler, GSC tools, current
+Lua scripts, native popup integration, and source. No prior mod package
+is required. The compiler must end up at:
+.t7mp-mod/tools/lua/hksc.exe
+
+Start the game fresh and wait for Lua compilation, then start a match.
+Native popups log: Native rank/weapon popup queue ready.
+See UPDATE-0.8.txt for progression behavior and current limitations.
+User save files, dumped game assets, and generated caches are not bundled.

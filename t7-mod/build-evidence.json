@@ -1,0 +1,59 @@
+{
+  "builds": [
+    {
+      "label": "Aug21",
+      "timestamp": "0x55d6edba",
+      "image_size_from_dump": "0xf2fc000",
+      "sha256": "cde899e4f57de2201c9f5e28c4950dd2a5f5e68690b7ad849c3f82b490d7f33a",
+      "rvas": {
+        "Cbuf_AddText": "0x53e420",
+        "Lua_ExecFile": "0x4d4db0",
+        "Image_Register": "0x3a4230"
+      },
+      "markers": {
+        "Cbuf_AddText": "40574883ec4048c7442420feffffff48895c2450488bda48",
+        "Lua_ExecFile": "40574883ec4048c7442420feffffff48895c2450488bfa48",
+        "Image_Register": "48895c24084889742410574883ec20418bf9410fb6f0488bd9"
+      }
+    },
+    {
+      "label": "Aug26",
+      "timestamp": "0x55de9142",
+      "image_size_from_dump": "0xf573000",
+      "sha256": "6492dfd9d5d19756d76bf9718e4bcd313541498ed25533a762a7cf59c5eb1720",
+      "rvas": {
+        "Cbuf_AddText": "0x53e4a0",
+        "Lua_ExecFile": "0x4d4e30",
+        "Lua_FindRawFile": "0x4db9e0",
+        "Lua_ReportError": "0x4dd860",
+        "Cmd_ExecuteSingleCommand": "0x53f3a0",
+        "LUI_OpenMenu_addmenu": "0x7369e0",
+        "LUI_GetRootName": "0x4e5a20",
+        "Image_Register": "0x3a4220"
+      },
+      "markers": {
+        "Cbuf_AddText": "40574883ec4048c7442420feffffff48895c2450488bda48",
+        "Lua_ExecFile": "40574883ec4048c7442420feffffff48895c2450488bfa48",
+        "Lua_FindRawFile": "4c8bdc5641564881ec48080000488b058c08f8004833c448",
+        "Lua_ReportError": "488bc4574883ec6048c740d8feffffff4889580848896810",
+        "Cmd_ExecuteSingleCommand": "48895c240848896c2410488974241848897c242041564883",
+        "LUI_OpenMenu_addmenu": "40574881eca000000048c7442420feffffff48899c24c800",
+        "LUI_GetRootName": "803d4d94d2000075254863c1488d0dadc1ab0a4869c0b000",
+        "Image_Register": "48895c24084889742410574883ec20418bf9410fb6f0488bd9"
+      }
+    }
+  ],
+  "note": "File inspection and mocked tests only; no live Aug26 game launch performed.",
+  "custom_camos": {
+    "material_size": "0x2a0",
+    "gfximage_size": "0x108",
+    "material_texture_count_offset": "0x270",
+    "material_image_table_offset": "0x280",
+    "material_image_stride": "0x20",
+    "asset_types": {
+      "material": 3,
+      "image": 6
+    },
+    "validation": "Dump-verified material helpers and image register; live image COM layout detected conservatively at runtime; no live beta weapon/stock-menu validation."
+  }
+}
