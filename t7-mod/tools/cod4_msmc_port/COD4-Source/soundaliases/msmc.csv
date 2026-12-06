@@ -1,0 +1,11 @@
+name,sequence,file,vol_min,vol_max,vol_mod,pitch_min,pitch_max,dist_min,dist_max,channel,type,probability,loop,masterslave,loadspec,subtitle,compression,secondaryaliasname,volumefalloffcurve,startdelay,speakermap,reverb,lfe percentage,center percentage,platform,envelop_min,envelop_max,envelop percentage,conversion
+#MSMC FIRE SOUND
+weap_msmc_fire_plr,,weapons/msmc/weap_msmc_fire.wav,0.9,0.95,wpnplyr,1,1.1,500000,,local,,,,0.85,,,,,weapon2,,,,
+weap_msmc_fire_npc,,weapons/msmc/weap_msmc_fire.wav,0.90,0.95,max,1,1.1,35,13780,weapon,,,,0.7,all_mp,,,,weapon4
+weap_msmc_fire_npc,,weapons/msmc/weap_msmc_fire.wav,0.90,0.95,max,1,1.1,35,10600,weapon,,,,0.7,!ac130 all_mp,,,,weapon4
+#MSMC RELOAD SOUNDS
+weap_msmc_charge,,weapons/msmc/weap_smg_charge.wav,1,1,wpnplyr,1,1,7,500,reload2d,,,,0.85,,,,,weapon2,
+weap_msmc_pull_charge,,weapons/msmc/weap_smg_pull_charge.wav,1,1,wpnplyr,1,1,7,500,reload2d,,,,0.85,,,,,weapon2,
+weap_msmc_mag_out,,weapons/msmc/weap_smg_mag_out.wav,1,1,wpnplyr,1,1,7,500,reload2d,,,,0.85,,,,,weapon2,
+weap_msmc_mag_in,,weapons/msmc/weap_smg_mag_in.wav,1,1,wpnplyr,1,1,7,500,reload2d,,,,0.85,,,,,weapon2,
+weap_msmc_futz,,weapons/msmc/weap_smg_futz.wav,0.5,0.6,wpnplyr,1,1,7,500,reload2d,,,,0.85,,,,,weapon2,

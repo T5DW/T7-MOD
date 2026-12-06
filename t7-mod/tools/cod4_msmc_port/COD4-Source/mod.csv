@@ -1,0 +1,38 @@
+#  _____                  _    _             __
+# |  _  |                | |  | |           / _|
+# | | | |_ __   ___ _ __ | |  | | __ _ _ __| |_ __ _ _ __ ___
+# | | | | '_ \ / _ \ '_ \| |/\| |/ _` | '__|  _/ _` | '__/ _ \
+# \ \_/ / |_) |  __/ | | \  /\  / (_| | |  | || (_| | | |  __/
+#  \___/| .__/ \___|_| |_|\/  \/ \__,_|_|  |_| \__,_|_|  \___|
+#       | |               We don't make the game you play.
+#       |_|                 We make the game you play BETTER.
+# 
+#            Website: http://openwarfaremod.com/
+
+sound,msmc,,all_mp
+
+xanim,viewmodel_msmc_ads_down
+xanim,viewmodel_msmc_ads_fire
+xanim,viewmodel_msmc_ads_up
+xanim,viewmodel_msmc_eotech_ads_down
+xanim,viewmodel_msmc_eotech_ads_up
+xanim,viewmodel_msmc_fire
+xanim,viewmodel_msmc_first_raise
+xanim,viewmodel_msmc_idle
+xanim,viewmodel_msmc_pullout
+xanim,viewmodel_msmc_pullout_quick
+xanim,viewmodel_msmc_putaway
+xanim,viewmodel_msmc_putaway_quick
+xanim,viewmodel_msmc_reflex_ads_down
+xanim,viewmodel_msmc_reflex_ads_up
+xanim,viewmodel_msmc_reload
+xanim,viewmodel_msmc_reload_empty
+xanim,viewmodel_msmc_sprint_in
+xanim,viewmodel_msmc_sprint_loop
+xanim,viewmodel_msmc_sprint_out
+
+xmodel,viewmodel_bo2_msmc
+xmodel,worldmodel_bo2_msmc
+
+
+

@@ -1,0 +1,2 @@
+-- Retired in 0.23. Stock online navigation is used.
+-- This stub replaces the old remade menu file during updates.

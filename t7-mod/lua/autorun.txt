@@ -1,0 +1,18 @@
+t7mp/buttons.lua
+t7mp/navigation.lua
+# Relative to .t7mp-mod/lua/. Compiled at startup and retried after native UI file execution.
+t7mp/test.lua
+t7mp/leveling.lua
+t7mp/account.lua
+t7mp/lan.lua
+
+t7mp/weapons.lua
+
+t7mp/discord.lua
+
+t7mp/lobby_progress.lua
+t7mp/lobby_ui.lua
+t7mp/camos.lua
+
+
+t7mp/class_weapons.lua
